@@ -8,7 +8,6 @@ A Machine Learning based Spam Message Classifier developed using Python, NLP, Co
 - NLP based text preprocessing
 - Stopword removal and stemming
 - Text vectorization using CountVectorizer
-- Multinomial Naive Bayes classification
 - Prediction visualization using Matplotlib
 
 ## Technologies Used
